@@ -1,0 +1,10 @@
+﻿{
+  "PluginID": "69d157b3b99af6ca148d3c92a4d73cd3",
+  "Name": "Ollama",
+  "Description": "Official Ollama plugin for STranslate",
+  "Author": "zggsong",
+  "Version": "1.0.0",
+  "Website": "https://github.com/STranslate/STranslate.Plugin.Translate.Ollama",
+  "ExecuteFileName": "STranslate.Plugin.Translate.Ollama.dll",
+  "IconPath": "icon.png"
+}
