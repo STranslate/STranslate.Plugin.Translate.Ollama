@@ -8,7 +8,8 @@ public class Settings
     public List<string> Models { get; set; } =
     [
         "qwen3.5",
-        "qwen3-coder-next",
+        "minimax-m2.5:cloud",
+        "glm-5:cloud"
     ];
     public bool Stream { get; set; } = true;
     /// <summary>
